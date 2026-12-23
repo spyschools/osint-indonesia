@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 OSINT Toolkit - NIK & No HP
-By: Fariz OSINT Build
+By: Fariz / Spy Schools
 """
 
 import sys
